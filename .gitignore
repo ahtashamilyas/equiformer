@@ -1,0 +1,4 @@
+.conda_envs/
+fairchem/
+models/
+*__pycache__*
